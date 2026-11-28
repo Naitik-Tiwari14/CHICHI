@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Chichi ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(145deg,#fff0f5,#fce4ec,#f5e9ff);
+  color: #87566c;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 65px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1,h2 {
+  font-family: 'Dancing Script', cursive;
+  color: #c36b91;
+}
+
+h1 { font-size: clamp(48px,10vw,76px); margin: 12px; }
+h2 { font-size: 42px; }
+
+p {
+  line-height: 1.9;
+  max-width: 520px;
+}
+
+button {
+  border: none;
+  background: #e99ab8;
+  color: white;
+  padding: 14px 27px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 12px;
+  box-shadow: 0 5px 18px #e9b5ca66;
+  transition: .3s;
+}
+
+button:hover { transform: translateY(-3px); }
+
+.card {
+  background: #ffffffb8;
+  padding: 28px;
+  border-radius: 25px;
+  max-width: 550px;
+  width: 100%;
+  box-shadow: 0 10px 35px #d99ab522;
+  margin: 15px auto;
+  border: 1px solid #ffffff;
+}
+
+.flower { font-size: 42px; margin: 12px; }
+
+.small { font-size: 13px; opacity: .75; }
+
+#letter {
+  display: none;
+  animation: appear .8s ease;
+}
+
+#reason {
+  min-height: 60px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 29px;
+  color: #c36b91;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(15px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  animation: fall linear forwards;
+  z-index: 5;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(400deg); opacity: 0; }
+}
+
+footer { padding: 30px; font-size: 13px; }
+</style>
+</head>
+
+<body>
+
+<section>
+  <div class="flower">🌷 🌸 🌷</div>
+  <p> A little corner of the internet, made just for </p>
+  <h1>Chichi ♡</h1>
+  <p>Some flowers, some hearts, and a little something from my heart.</p>
+  <button onclick="document.getElementById('start').scrollIntoView({behavior:'smooth'})">
+    Open your little surprise 💗
+  </button>
+  <p class="small">Made with lots of love ♡</p>
+</section>
+
+<section id="start">
+  <div class="flower">🧸 💌</div>
+  <h2>Hey, Chichi...</h2>
+  <div class="card">
+    <p>
+      I know That You are angryyy and that's totally valid my love.
+      I made this little page JUST TO APOLOGIZE 😭😭
+      I want to say, and I want to say them properly.
+    </p>
+    <button onclick="openLetter()">Open my letter 💌</button>
+  </div>
+
+  <div id="letter" class="card">
+    <h2>I'm really sorry ♡</h2>
+    <p>
+      Yesterday, when you came late i just got sad and also angry.
+      And just went to sleep 😭🙏
+      I shouldn't do that yesterdayy!!! Sorryyyyy YARRRR!!!!!😭😭🙏
+    </p>
+    <p>
+      And when you Blocked me subah from chichi vali id se i thought pta ni glitch hogaa
+      But Srishti se bhi krdiaaa 😭💔💔💔
+      Aise block block hi khelte rhenge to shadi tk kaise pohochenge😭😓😓
+    </p>
+    <p>
+      I'm genuienly sorry to make you feel like that my loveee <3
+    </p>
+    <p>
+     You matter alot for meee......<3
+      Plss block ni kraa kr aise😭😓😓💔
+    </p>
+    <p>
+      I'm not making excuses.
+      I just want you to know that I Understand you 
+      and loveeee youuuu sooo muchhhhhhh my sweetyyyyyy..
+      
+    </p>
+    <p><b>I'm sorry, MY Chichi. ♡</b></p>
+  </div>
+</section>
+
+<section>
+  <div class="flower">🌼 🌸 🌼</div>
+  <h2>A few little reminders...</h2>
+  <p>Things I hope you never forget.</p>
+
+  <div class="card">
+    <div id="reason">Tap the button for a little reminder ♡</div>
+    <button onclick="nextReason()">A little reminder 🌷</button>
+  </div>
+</section>
+
+<section>
+  <div class="flower">🦋 💗 🦋</div>
+  <h2>You deserve the little things.</h2>
+
+  <div class="card">
+    <p>To be listened to.</p>
+    <p>To feel appreciated.</p>
+    <p>To have your feelings understood.</p>
+    <p>To never feel like you're asking for too much.</p>
+    <p>And to receive the same love and care you give.</p>
+  </div>
+</section>
+
+<section>
+  <div class="flower">💐</div>
+  <h1>One last thing...</h1>
+  <div class="card">
+    <p>
+      I don't expect this little website to fix everything.
+      I just wanted to make something that reminds you
+      how much you mean to me.
+    </p>
+    <p>
+      I'm going to try to be more thoughtful,
+      communicate better, and not take your time
+      and affection for granted.
+    </p>
+    <h2>I'm sorry, Chichi. ♡</h2>
+    <p>Whenever you're ready, I'd love to listen.</p>
+    <button onclick="celebrate()">A little shower of love ♡</button>
+    <p id="ending"></p>
+  </div>
+</section>
+
+<footer>
+  Made with love, just for Chichi 🌷<br>
+  Always wishing you a smile ♡
+</footer>
+
+<script>
+function openLetter() {
+  document.getElementById('letter').style.display = 'block';
+  document.getElementById('letter').scrollIntoView({
+    behavior:'smooth', block:'center'
+  });
+}
+
+const reasons = [
+  "Your smile makes ordinary days special. 🌷",
+  "I love the way you make me smile. 💗",
+  "You deserve all the flowers in the world. 🌸",
+  "Your feelings will always matter. 🦋",
+  "I'm grateful to have you in my life. 💌",
+  "You are someone truly special to me. ♡"
+];
+
+let index = 0;
+
+function nextReason() {
+  document.getElementById('reason').textContent =
+    reasons[index % reasons.length];
+  index++;
+}
+
+function petal() {
+  const p = document.createElement('div');
+  p.className = 'petal';
+  p.textContent = ['🌸','💗','🌷','💕','✨'][Math.floor(Math.random()*5)];
+  p.style.left = Math.random()*100 + 'vw';
+  p.style.animationDuration = (4+Math.random()*4)+'s';
+  p.style.fontSize = (15+Math.random()*15)+'px';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),8000);
+}
+
+setInterval(petal, 650);
+
+function celebrate() {
+  for(let i=0;i<30;i++) {
+    setTimeout(petal,i*90);
+  }
+  document.getElementById('ending').textContent =
+    "Sending you a garden full of hugs and flowers! 🌷💗";
+}
+</script>
+
+</body>
+</html>
